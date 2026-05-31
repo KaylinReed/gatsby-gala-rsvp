@@ -493,18 +493,13 @@ export default function App() {
                 🎶 Song Request
               </a>
             </div>
-          </div>
-        </div>
-      </header>
-
-
-            
             {isAdminRoute ? (
               <div className="tiny" style={{ marginTop: 10 }}>
                 Admin mode enabled (URL includes <code>?admin=1</code>).
               </div>
             ) : null}
           </div>
+        </div>
       </header>
 
       <section className="card">
