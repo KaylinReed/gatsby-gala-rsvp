@@ -7,7 +7,6 @@
 import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-import portrait from "./assets/kaylin-gatsby-portrait.jpg";
 import mood1 from "./assets/moodboard-1.jpg";
 import mood2 from "./assets/moodboard-2.jpg";
 
@@ -464,13 +463,6 @@ export default function App() {
     <div className="shell">
       <header className="hero">
         <div className="hero-card">
-          <div className="hero-image-wrap">
-            <img
-              className="hero-image"
-              src={portrait}
-              alt="Portrait"
-              style={{ opacity: portraitOpacity }}
-            />
           </div>
 
           <div className="hero-text">
@@ -548,9 +540,25 @@ export default function App() {
 
       <section className="card">
         <h2>QR Code</h2>
-        <p className="small">Scan to open the RSVP page.</p>
-        <QR url={EVENT.publicSiteUrl} />
+        <p className="small">Scan QR to upload your party photos/videos.</p>
+        <QR url="https://photos.app.goo.gl/JQM4GWFeSGcLuXdk9" />
       </section>
+
+      <section className="card">
+      <h2>Song Requests</h2>
+      <p className="small">Tell us what song you’d love to hear!</p>
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSebcBWrMp3XEwPXGOqAV384eQzsSeKd81dshJeMpnIjIiePQg/viewform?embedded=true"
+        width="640"
+        height="426"
+        frameBorder="0"
+        marginHeight="0"
+        marginWidth="0"
+      >
+        Loading…
+      </iframe>
+    </section>
+
 
       <footer className="footer">
          ✨ All Gifts and Gift cards are welcome ✨ • See you at {EVENT.startTime} 🥂
