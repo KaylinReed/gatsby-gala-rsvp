@@ -457,14 +457,11 @@ export default function App() {
   // Portrait opacity: default 60% (within 50–70%). Adjustable in admin.
   const [portraitOpacity, setPortraitOpacity] = useState(0.9);
 
- 
 
   return (
     <div className="shell">
       <header className="hero">
         <div className="hero-card">
-          </div>
-
           <div className="hero-text">
             <div className="kicker">✦ From Roaring 20’s to Thriving 30’s ✦</div>
             <h1 className="title">{EVENT.title}</h1>
@@ -480,32 +477,38 @@ export default function App() {
               <div className="muted">{EVENT.address}</div>
             </div>
 
+            <div className="btn-row">
+              <a href="#rsvp" className="btn btn-primary">RSVP Now</a>
+              <a href="#dress" className="btn btn-secondary">Dress Inspiration</a>
+            </div>
+
             <div className="hero-buttons">
               <a href="https://photos.app.goo.gl/JQM4GWFeSGcLuXdk9" className="btn">
                 📸 Upload Photos
               </a>
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLSebcBWrMp3XEwPXGOqAV384eQzsSeKd81dshJeMpnIjIiePQg/viewform?usp=header" className="btn">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSebcBWrMp3XEwPXGOqAV384eQzsSeKd81dshJeMpnIjIiePQg/viewform?usp=header"
+                className="btn"
+              >
                 🎶 Song Request
               </a>
             </div>
+          </div>
+        </div>
+      </header>
+
+
             
-            <div className="btn-row">
-            <a href="#rsvp" className="btn btn-primary">RSVP Now</a>
-            <a href="#dress" className="btn btn-secondary">Dress Inspiration</a>
-            </div>
-
-
             {isAdminRoute ? (
               <div className="tiny" style={{ marginTop: 10 }}>
                 Admin mode enabled (URL includes <code>?admin=1</code>).
               </div>
             ) : null}
           </div>
-        </div>
       </header>
 
       <section className="card">
-        <h2>Countdown to {EVENT.startTime}</h2>
+        <h2>A LITTLE PARTY NEVER KILLED NOBODY!✨ LET THE COUNTDOWN BEGIN: </h2>
         <p className="small"> Arrive on time to capture the glamour — Instant Photo Booth moments await ✨</p>
         <Countdown />
       </section>
@@ -569,7 +572,7 @@ export default function App() {
 
 
       <footer className="footer">
-         ✨ All Gifts and Gift cards are welcome ✨ • See you at {EVENT.startTime} 🥂
+         ✨ All Gifts and Gift cards are welcome ✨ • Feel free to bring your own XYZ 🥂 • See you at {EVENT.startTime} 🥂
       </footer>
     </div>
   );
