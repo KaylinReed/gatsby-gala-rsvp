@@ -3,6 +3,7 @@
 /* Optional refined typography (Google Fonts) */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;600;700&display=swap');
 
+
 :root{
   --bg:#07070c;
   --panel: rgba(255,255,255,.035);
@@ -156,16 +157,24 @@ h2{
 /* HERO */
 .hero{ margin-bottom: 10px; }
 
-.hero-card{
-  display:grid;
-  grid-template-columns: 280px 1fr;
+
+.hero-card {
+  display: flex;              /* switch from grid to flex */
+  flex-direction: column;     /* stack content vertically */
+  align-items: center;        /* center horizontally */
   gap: 20px;
   border-radius: 24px;
   padding: 18px;
-  border:1px solid rgba(214,179,106,.25);
+  border: 1px solid rgba(214,179,106,.25);
   background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015));
   box-shadow: 0 18px 45px rgba(0,0,0,.35);
 }
+
+.hero-text {
+  text-align: center;         /* center text inside */
+  max-width: 600px;           /* optional: keep it contained */
+}
+
 
 @media (max-width: 920px){
   .hero-card{ grid-template-columns: 1fr; }

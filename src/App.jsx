@@ -480,6 +480,14 @@ export default function App() {
               <div className="muted">{EVENT.address}</div>
             </div>
 
+            <div className="hero-buttons">
+              <a href="https://photos.app.goo.gl/JQM4GWFeSGcLuXdk9" className="btn">
+                📸 Upload Photos
+              </a>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSebcBWrMp3XEwPXGOqAV384eQzsSeKd81dshJeMpnIjIiePQg/viewform?usp=header" className="btn">
+                🎶 Song Request
+              </a>
+            </div>
             
             <div className="btn-row">
             <a href="#rsvp" className="btn btn-primary">RSVP Now</a>
